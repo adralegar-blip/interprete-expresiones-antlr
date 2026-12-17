@@ -1,0 +1,10 @@
+# Variables, precedencia y potencias
+a = 5
+b = 10
+a + b * 2
+x = 3.5
+y = x ^ 2
+z = y / 2
+print z
+print 2 ^ 3 ^ 2
+print -(a - b) * 2
